@@ -1,6 +1,6 @@
 const Accueil = () => {
   return (
-    <>first</>
+    <></>
   )
 }
 
