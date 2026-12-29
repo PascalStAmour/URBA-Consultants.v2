@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  /* Couleurs */
+  --color-forest: #203d32;
+  --color-deep: #142b23;
+  --color-sage: #a9b6a0;
+  --color-paper: #f4f3ed;
+  --color-ink: #242e29;
+  --color-muted: #65716a;
+  --color-line: #d2d8cd;
+  --color-copper: #a77755;
+
+  /* Typographie */
+  --font-sans: "Google Sans", sans-serif;
+
+  /* Largeur maximale */
+  --container-site: 1240px;
+}
+
+@layer base {
+  body {
+    @apply bg-paper font-sans text-ink;
+  }
+}
