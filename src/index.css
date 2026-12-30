@@ -3,9 +3,13 @@
 @theme {
   /* Couleurs */
   --color-forest: #203d32;
+  --color-forest-light: #3f594b;
   --color-deep: #142b23;
   --color-sage: #a9b6a0;
+  --color-sage-light: #d0ddc8;
+  --color-sage-pale: #d2dfcb;
   --color-paper: #f4f3ed;
+  --color-paper-light: #f0f2ed;
   --color-ink: #242e29;
   --color-muted: #65716a;
   --color-line: #d2d8cd;
@@ -18,8 +22,4 @@
   --container-site: 1240px;
 }
 
-@layer base {
-  body {
-    @apply bg-paper font-sans text-ink;
-  }
-}
+@

@@ -7,7 +7,7 @@ import Equipe from "../pages/equipe";
 import Expertise from "../pages/expertise";
 import NotFound from "../pages/notfound";
 
-const routes = [
+export const routes = [
   {
     path: "/",
     Component: App,
