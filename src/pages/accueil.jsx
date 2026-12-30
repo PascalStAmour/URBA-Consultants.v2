@@ -99,7 +99,7 @@ const Proximite = () => (
         </p>
         <NavLink
             to="/equipe"
-            className="mt-7 inline-flex min-h-[50px] items-center border border-paper bg-paper px-6 py-3 text-sm font-semibold text-forest transition hover:border-sage hover:bg-sage"
+            className="mt-7 inline-flex min-h-[50px] items-center border border-paper bg-paper px-6 py-3 text-sm font-semibold text-forest transition hover:bg-forest hover:text-white"
         >
             Rencontrer l'équipe
         </NavLink>

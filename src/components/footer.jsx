@@ -10,7 +10,7 @@ const Footer = () => (
             <div className="sm:col-span-2 lg:col-span-1">
                 <a className="inline-flex flex-col leading-none text-white no-underline">
                     <span className="text-[34px] font-semibold tracking-[-.07em]">
-                        URBA<span className="text-sage-light">+</span>
+                        URBA<span className="text-red-400">+</span>
                     </span>
                     <span className="mt-1 text-[12px] font-semibold tracking-[.07em]">CONSULTANTS</span>
                 </a>
