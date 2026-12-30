@@ -17,7 +17,7 @@ const Header = () => {
     );
 
     return (
-        <nav className="fixed inset-x-0 top-0 z-50 border-b border-black/5">
+        <nav className="fixed inset-x-0 top-0 z-50 border-b border-black/5 bg-paper">
             <div className="flex max-w-[1240px] h-22 items-center justify-between gap-8 mx-auto px-6">
                 <Logo/>
                 <div className="flex items-center gap-8 mr-4">
@@ -25,7 +25,7 @@ const Header = () => {
                             <NavLink
                                 key={route.path}
                                 to={route.path}
-                                className="relative cursor-pointer text-[16px] font-medium text-ink transition-colors duration-300 hover:text-[#CE2029] after:absolute after:bottom-[-5px] after:left-0 after:h-[2px] after:w-0 after:bg-[#CE2029] after:transition-all after:duration-300 hover:after:w-full"
+                                className="relative cursor-pointer text-[15px] font-medium text-ink transition-colors duration-300 hover:text-[#CE2029] after:absolute after:bottom-[-5px] after:left-0 after:h-[2px] after:w-0 after:bg-[#CE2029] after:transition-all after:duration-300 hover:after:w-full"
                             >
                                 {route.handle.title}
                             </NavLink>
