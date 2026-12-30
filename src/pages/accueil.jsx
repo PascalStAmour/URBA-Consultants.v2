@@ -43,15 +43,12 @@ const Approche = () => (
         <div className="mx-auto grid max-w-site gap-8 md:grid-cols-2 md:items-end md:gap-16">
             <div>
                 <p className="mb-4 text-xs font-bold uppercase tracking-[.16em] text-muted">Notre approche</p>
-                <h2 id="approche-titre" className="text-4xl leading-tight tracking-tight text-forest sm:text-5xl">
-                    Deux divisions.<br />Une vision commune.
-                </h2>
+                <h2 id="approche-titre" className="text-4xl leading-tight tracking-tight text-forest sm:text-5xl"> Deux divisions.<br />Une vision commune.</h2>
             </div>
             <p className="text-lg text-muted">
                 Comprendre les lieux, répondre aux enjeux d'aménagement et accompagner les projets. URBA+ réunit des expertises complémentaires pour les promoteurs, propriétaires et municipalités.
             </p>
         </div>
-
         <div className="mx-auto mt-10 grid max-w-site gap-5 md:grid-cols-2">
             <article className="flex flex-col items-start justify-between gap-8 border border-line bg-white p-7 sm:p-9">
                 <div>
@@ -63,7 +60,6 @@ const Approche = () => (
                     Explorer la division <span aria-hidden="true">→</span>
                 </a>
             </article>
-
             <article className="flex flex-col items-start justify-between gap-8 border border-line bg-white p-7 sm:p-9">
                 <div>
                     <p className="text-xs font-bold uppercase tracking-widest text-muted">Urbanisme municipal</p>
@@ -86,7 +82,6 @@ const Proximite = () => (
     <section className="max-h-[470px] grid bg-forest text-paper md:grid-cols-2">
         <img
             src={Studio}
-            alt="Espace de travail de l'équipe URBA+"
             className="h-72 w-full object-cover md:h-full md:min-h-[440px]"
         />
         <div className="flex flex-col items-start justify-center px-6 py-14 sm:px-10 lg:px-16">

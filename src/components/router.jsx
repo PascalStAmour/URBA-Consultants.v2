@@ -21,17 +21,17 @@ export const routes = [
             {
                 path: "expertise",
                 Component: Expertise,
-                handle: { title: "Notre expertise" },
-            },
-            { 
-                path: "equipe",
-                Component: Equipe,
-                handle: { title: "Notre équipe" },
+                handle: { title: "Expertises" },
             },
             {
                 path: "realisation",
                 Component: Realisation,
                 handle: { title: "Réalisation" },
+            },
+            { 
+                path: "equipe",
+                Component: Equipe,
+                handle: { title: "Notre équipe" },
             },
             {
                 path: "contact",

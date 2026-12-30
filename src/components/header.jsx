@@ -18,7 +18,7 @@ const Header = () => {
 
     return (
         <nav className="fixed inset-x-0 top-0 z-50 border-b border-black/5 bg-paper">
-            <div className="flex max-w-[1240px] h-22 items-center justify-between gap-8 mx-auto px-6">
+            <div className="flex max-w-[1240px] h-22 items-center justify-between gap-6 mx-auto px-6">
                 <Logo/>
                 <div className="flex items-center gap-8 mr-4">
                     {
