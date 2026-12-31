@@ -38,7 +38,7 @@ const Portrait = ({ initials }) => (
  * @returns
  */
 const MemberCard = ({ person }) => (
-    <article className="group min-w-0">
+    <article className="cursor-pointer group min-w-0">
         <div className="overflow-hidden border border-line bg-white p-2 transition duration-300 group-hover:-translate-y-1 group-hover:shadow-lg">
             <Portrait initials={person.initials} />
         </div>

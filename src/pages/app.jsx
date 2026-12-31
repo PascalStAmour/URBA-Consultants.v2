@@ -10,11 +10,11 @@ import Footer from "../components/footer";
 const App = () => {
   return (
     <div className="flex min-h-dvh flex-col">
-      <Header/>
-      <main className="flex-1 mt-22">
-        <Outlet/>
-      </main>
-      <Footer/>
+        <Header/>
+        <main className="flex-1 mt-22">
+            <Outlet/>
+        </main>
+        <Footer/>
     </div>
   )
 }
