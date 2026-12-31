@@ -11,7 +11,7 @@ const App = () => {
   return (
     <div className="flex min-h-dvh flex-col">
         <Header/>
-        <main className="flex-1 mt-22">
+        <main className="flex flex-col flex-1 mt-22">
             <Outlet/>
         </main>
         <Footer/>
