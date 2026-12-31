@@ -39,13 +39,21 @@ const Header = () => {
                             </NavLink>
                         )
                     )}
-                    <Button className="group flex items-center gap-3 bg-forest px-5 py-3 cursor-pointer text-[14px] font-semibold text-white transition-colors duration-300 hover:bg-forest-light">Parlons de votre projet</Button>
-                </div>
+                        <Button
+                            as={NavLink}
+                            to="/contact"
+                            className="inline-flex group flex items-center gap-3 bg-forest px-5 py-3 cursor-pointer text-[14px] font-semibold text-white transition-colors duration-300 hover:bg-forest-light"
+                        >
+                            Parlons de votre projet
+                        </Button>
+                    </div>
             </div>
         </nav>
     );
 };
 
 export default Header;
+
+
 
 

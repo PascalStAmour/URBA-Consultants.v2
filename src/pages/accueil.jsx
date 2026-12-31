@@ -1,4 +1,5 @@
 import { NavLink } from 'react-router';
+import { Button } from '@headlessui/react';
 import Hero from '../assets/backgrounds/hero.png';
 import Studio from '../assets/backgrounds/studio.png';
 
@@ -22,12 +23,20 @@ const Jumbotron = () => (
             </h1>
             <p className="mt-7 max-w-[530px] text-lg text-paper sm:text-xl">Des solutions d'urbanisme ancrées dans la réalité du territoire, au service des projets et des collectivités.</p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-                <a className="inline-flex min-h-[50px] items-center justify-center border border-[#f4f3ed] bg-paper px-6 py-3.5 text-center text-sm font-semibold text-forest transition hover:border-forest hover:bg-forest hover:text-white" href="/expertises">
+                <Button
+                    as={NavLink}
+                    to="/expertise"
+                    className="inline-flex min-h-[50px] items-center justify-center border border-[#f4f3ed] bg-paper px-6 py-3.5 text-center text-sm font-semibold text-forest transition hover:border-forest hover:bg-forest hover:text-white"
+                >
                     Découvrir nos expertises
-                </a>
-                <a className="inline-flex min-h-[50px] items-center justify-center border border-white/50 px-6 py-3.5 text-center text-sm font-semibold transition hover:bg-paper hover:text-forest" href="/contact">
+                </Button>
+                <Button
+                    as={NavLink}
+                    to="/contact"
+                    className="inline-flex min-h-[50px] items-center justify-center border border-white/50 px-6 py-3.5 text-center text-sm font-semibold transition hover:bg-paper hover:text-forest"
+                >
                     Parlons de votre projet
-                </a>
+                </Button>
             </div>
         </div>
         <span className="absolute bottom-4 right-6 text-xs text-white/85 sm:right-8">Paysage illustratif · Laurentides</span>
@@ -56,7 +65,7 @@ const Approche = () => (
                     <h3 className="mt-5 text-3xl text-forest">Donner forme à vos projets.</h3>
                     <p className="mt-4 max-w-prose text-muted">Évaluer les possibilités d’un site, préparer les demandes et planifier un développement adapté à son milieu.</p>
                 </div>
-                <a className="border border-forest px-5 py-3 text-sm font-semibold text-forest transition hover:bg-forest hover:text-white" href="/planification-developpement">
+                <a className="border border-forest px-5 py-3 text-sm font-semibold text-forest transition hover:bg-forest hover:text-white" href="/expertise">
                     Explorer la division <span aria-hidden="true">→</span>
                 </a>
             </article>
@@ -66,7 +75,7 @@ const Approche = () => (
                     <h3 className="mt-5 text-3xl text-forest">Façonner des collectivités durables.</h3>
                     <p className="mt-4 max-w-prose text-muted">Accompagner les municipalités dans leurs outils de planification, leurs règlements et leur vision territoriale.</p>
                 </div>
-                <a className="border border-forest px-5 py-3 text-sm font-semibold text-forest transition hover:bg-forest hover:text-white" href="/urbanisme-municipal">
+                <a className="border border-forest px-5 py-3 text-sm font-semibold text-forest transition hover:bg-forest hover:text-white" href="/expertise">
                     Explorer la division <span aria-hidden="true">→</span>
                 </a>
             </article>

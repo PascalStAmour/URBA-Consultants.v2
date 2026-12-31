@@ -27,7 +27,7 @@ const mandatsMunicipaux = [
 /** Hero de la page des réalisations. */
 const Hero = () => (
   <section aria-labelledby="realisations-titre" className="relative isolate overflow-hidden bg-forest text-paper">
-    <div aria-hidden="true" className="absolute right-0 top-1/2 -z-10 -translate-x-1/2 -translate-y-1/2 select-none font-serif text-9xl font-light leading-none text-white/5">+</div>
+    <div aria-hidden="true" className="absolute right-[0%] top-1/2 -z-10 -translate-x-1/2 -translate-y-1/2 select-none font-serif text-[28rem] font-light leading-none text-white/[.035]">+</div>
     <div className="mx-auto max-w-site px-6 pb-20 pt-16 sm:px-8 sm:pb-24 sm:pt-20 lg:pb-28 lg:pt-24">
       <p className="mb-5 text-xs font-bold uppercase tracking-widest text-sage-light">Portfolio</p>
       <h1 id="realisations-titre" className="max-w-4xl text-5xl leading-none tracking-tight sm:text-6xl lg:text-7xl">Nos mandats<br /><span className="font-normal text-sage-pale">documentés.</span></h1>
