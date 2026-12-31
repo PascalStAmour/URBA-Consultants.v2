@@ -42,6 +42,35 @@ const contactSchema = Yup.object({
  */
 const Contact = () => {
 
+    const mandateLabels = {
+        developpement: 'Planification et développement',
+        municipal: 'Urbanisme municipal',
+        autre: 'Autre demande',
+    };
+
+    /** 
+     * Ouvre le logiciel de courriel avec les renseignements du formulaire préremplis. 
+     * @returns
+     */
+    const handleContactSubmit = (values, { setStatus }) => {
+        const subject = `Demande de contact — ${values.nom}`;
+        const body = [
+            `Nom complet : ${values.nom}`,
+            `Courriel : ${values.email}`,
+            `Organisation : ${values.org || 'Non précisée'}`,
+            `Téléphone : ${values.tel || 'Non précisé'}`,
+            `Type de mandat : ${mandateLabels[values.type] || values.type}`,
+            `Localisation du projet : ${values.lieu || 'Non précisée'}`,
+            '',
+            'Description du projet :',
+            values.message,
+        ].join('\n');
+
+        const mailtoUrl = `mailto:info@urbaplus.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        window.location.href = mailtoUrl;
+        setStatus({ openedEmail: true });
+    };
+
     const formik = useFormik({
         initialValues: {
             nom: '',
@@ -54,7 +83,7 @@ const Contact = () => {
             consent: false,
         },
         validationSchema: contactSchema,
-        onSubmit: (_values, { setStatus }) => { setStatus({ submitted: true }) }
+        onSubmit: handleContactSubmit
     });
 
     const fieldError = (name) => {
