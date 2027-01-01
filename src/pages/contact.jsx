@@ -88,11 +88,7 @@ const Contact = () => {
 
     const fieldError = (name) => {
         if (!formik.touched[name] || !formik.errors[name]) return null;
-        return (
-            <small className={FIELD_ERROR_CLASS} role="alert">
-                {formik.errors[name]}
-            </small>
-        );
+        return (<small className={FIELD_ERROR_CLASS} role="alert"> {formik.errors[name]} </small>);
     };
 
     return (
@@ -262,7 +258,7 @@ const Contact = () => {
                 </div>
             </section>
         </main>
-);
+    );
 };
 
 export default Contact;
