@@ -94,13 +94,18 @@ const Contact = () => {
     return (
         <main id="main" tabIndex="-1" className="flex flex-col">
 
-            <section className="relative overflow-hidden bg-forest px-6 py-16 text-paper sm:px-8 sm:py-20">
-            <span className="pointer-events-none absolute -right-4 -top-24 text-[22rem] font-extralight leading-none text-white/[.03] sm:-right-3 sm:-top-48 sm:text-[38rem]">+</span>
-            <div className="relative mx-auto max-w-site">
-                <p className="mb-4 text-xs font-bold uppercase tracking-[.16em] text-sage">Contact</p>
-                <h1 className="max-w-[900px] text-5xl leading-[1.02] tracking-[-.06em] sm:text-6xl lg:text-[5.5rem]">Donnons forme à vos ambitions.</h1>
-                <p className="mt-6 max-w-[670px] text-lg text-paper-light sm:text-xl">Vous souhaitez entreprendre un projet ou discuter d'un enjeu municipal? Présentez-nous vos besoins.</p>
-            </div>
+            <section aria-labelledby="equipe-titre" className="relative isolate overflow-hidden bg-forest text-paper">
+                <div aria-hidden="true" className="absolute right-[0%] top-1/2 -z-10 -translate-x-1/2 -translate-y-1/2 select-none font-serif text-[28rem] font-light leading-none text-white/[.035]">+</div>
+                <div className="mx-auto max-w-site px-6 pb-20 pt-16 sm:px-8 sm:pb-24 sm:pt-20 lg:pb-28 lg:pt-24">
+                    <p className="mb-5 text-xs font-bold uppercase tracking-widest text-sage-light">Contact</p>
+                    <h1 id="equipe-titre" className="max-w-4xl text-5xl leading-none tracking-tight sm:text-6xl lg:text-7xl">Donnons forme à vos ambitions.</h1>
+                    <div className="mt-8 flex max-w-3xl flex-col gap-6 border-l border-sage/60 pl-5 sm:mt-10 sm:flex-row sm:items-end sm:justify-between sm:gap-12 sm:pl-7">
+                        <p className="max-w-xl text-lg leading-8 text-paper-light">Vous souhaitez entreprendre un projet ou discuter d'un enjeu municipal? Présentez-nous vos besoins.</p>
+                    </div>
+                </div>
+                <div aria-hidden="true" className="h-2 bg-sage/30">
+                    <div className="h-full w-1/3 bg-sage-light" />
+                </div>
             </section>
 
             <section className="bg-paper px-6 py-16 sm:px-8 sm:py-20 lg:py-24">
@@ -112,7 +117,8 @@ const Contact = () => {
                         <div className="space-y-7">
                             <div>
                                 <h3 className="mb-2 text-xl font-semibold tracking-tight text-forest">Adresse</h3>
-                                <p className="text-muted">3, rue Saint-Donat<br />Sainte-Agathe-des-Monts, Québec</p>
+                                <p className="text-muted">3, rue Saint-Donat<br />Sainte-Agathe-des-Monts, Québec<br />J8C 1P4</p>
+                                
                             </div>
                             <div>
                                 <h3 className="mb-2 text-xl font-semibold tracking-tight text-forest">Téléphone</h3>

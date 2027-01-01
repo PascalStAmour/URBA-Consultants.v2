@@ -4,7 +4,7 @@
 const professionnels = [
     { initials: 'LL', name: 'Luc Légaré', role: 'Urbaniste principal' },
     { initials: 'AL', name: 'Alexandre Labelle', role: 'Urbaniste · Chargé de projet' },
-    { initials: 'ML', name: 'Marie-Ève Légaré', role: 'Chargée de projet' },
+    { initials: 'ML', name: 'Marie-Ève Légaré', role: 'Urbaniste · Chargée de projet' },
     { initials: 'MP', name: 'Maï-Li Paquet', role: 'Chargée de projet' },
     { initials: 'NV', name: 'Nathan Voyer', role: 'Chargé de projet' },
     { initials: 'JG', name: 'Johanne Gagnon', role: 'Technicienne en urbanisme · Dessin technique' },

@@ -30,7 +30,7 @@ const Footer = () => (
             </div>
         </div>
         <div className="mx-auto mt-9 flex max-w-site flex-col gap-3 border-t border-white/15 pt-5 text-xs sm:flex-row sm:justify-between">
-            <span>© URBA+ Consultants · Prototype de refonte</span>
+            <span>© URBA+ Consultants</span>
             <a className="w-fit hover:underline" href="https://www.urbaplus.com/" target="_blank" rel="noopener noreferrer">Site actuel</a>
         </div>
     </footer>

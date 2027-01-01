@@ -65,7 +65,7 @@ const Approche = () => (
                     <h3 className="mt-5 text-3xl text-forest">Donner forme à vos projets.</h3>
                     <p className="mt-4 max-w-prose text-muted">Évaluer les possibilités d’un site, préparer les demandes et planifier un développement adapté à son milieu.</p>
                 </div>
-                <a className="border border-forest px-5 py-3 text-sm font-semibold text-forest transition hover:bg-forest hover:text-white" href="/expertise">
+                <a className="border border-forest px-5 py-3 text-sm font-semibold text-forest transition hover:bg-forest hover:text-white" href="/expertise#planification">
                     Explorer la division <span aria-hidden="true">→</span>
                 </a>
             </article>
@@ -75,7 +75,7 @@ const Approche = () => (
                     <h3 className="mt-5 text-3xl text-forest">Façonner des collectivités durables.</h3>
                     <p className="mt-4 max-w-prose text-muted">Accompagner les municipalités dans leurs outils de planification, leurs règlements et leur vision territoriale.</p>
                 </div>
-                <a className="border border-forest px-5 py-3 text-sm font-semibold text-forest transition hover:bg-forest hover:text-white" href="/expertise">
+                <a className="border border-forest px-5 py-3 text-sm font-semibold text-forest transition hover:bg-forest hover:text-white" href="/expertise#municipal">
                     Explorer la division <span aria-hidden="true">→</span>
                 </a>
             </article>
